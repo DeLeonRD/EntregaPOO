@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #050f2d;
+    color: #ffffff;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-container h1 {
+    color: #0078ff;
+    margin-bottom: 10px;
+}
+
+.login-container h2 {
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.login-container form {
+    background-color: #081437;
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #0066cc;
+    width: 350px;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.login-container input[type="email"],
+.login-container input[type="password"],
+.login-container input[type="text"],
+.login-container input[type="number"],
+.login-container select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #0066cc;
+    border-radius: 5px;
+    background-color: #0a1a45;
+    color: #ffffff;
+}
+
+.login-container input[type="submit"],
+button, .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #0066ff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.login-container input[type="submit"]:hover,
+button:hover, .btn:hover {
+    background-color: #0055cc;
+}
+
+.error {
+    background-color: #ff0000;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.success {
+    background-color: #00cc00;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #0a1a45;
+}
+
+th, td {
+    border: 1px solid #0066cc;
+    padding: 10px;
+    text-align: left;
+    color: #ffffff;
+}
+
+th {
+    background-color: #0066cc;
+}
+
+.header {
+    background-color: #050f2d;
+    padding: 20px;
+    border-bottom: 1px solid #0066cc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header a {
+    color: #0066ff;
+    text-decoration: none;
+}
+
+.header a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    padding: 20px;
+}
+
+.formulario {
+    background-color: #081437;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.formulario input, .formulario select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #0066cc;
+    border-radius: 5px;
+    background-color: #0a1a45;
+    color: #ffffff;
+}
+
+.formulario input[type="submit"] {
+    width: auto;
+    padding: 10px 20px;
+}
+
+.menu-lateral {
+    width: 300px;
+    background-color: #050f2d;
+    position: fixed;
+    height: 100%;
+    padding: 20px;
+}
+
+.menu-lateral h2 {
+    color: #0078ff;
+    margin-bottom: 30px;
+}
+
+.menu-lateral a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #0066ff;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.menu-lateral a:hover {
+    background-color: #0055cc;
+}
+
+.contenido-principal {
+    margin-left: 320px;
+    padding: 20px;
+}
+
+.disponible {
+    color: #00ff00;
+    font-weight: bold;
+}
+
+.no-disponible {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.activo {
+    color: #ffff00;
+    font-weight: bold;
+}
